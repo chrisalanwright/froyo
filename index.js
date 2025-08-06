@@ -16,4 +16,10 @@ for (let flavor of flavors) {
   }
 }
 
+// As we iterate through the array of flavors,
+// we check if the flavor already exists. If it does, we increase
+// its value by 1. If it does not, we add it to the object
+// with a value of 1. This way the object keeps track of the times each
+// flavor appears in the array.
+
 console.log("Flavor by count", flavorCounts);
