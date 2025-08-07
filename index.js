@@ -22,4 +22,4 @@ for (let flavor of flavors) {
 // with a value of 1. This way the object keeps track of the times each
 // flavor appears in the array.
 
-console.log("Flavor by count", flavorCounts);
+console.log("Flavors by count", flavorCounts);
